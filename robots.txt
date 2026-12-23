@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dsstaekwondo.rumahdigital.click/sitemap.xml
